@@ -1,6 +1,6 @@
 cask "battuta" do
-  version "1.3.0"
-  sha256 "38a89b51bfeced64f0b94a96a346836bd1c03b8f04fe2a904ad8248c11d0b139"
+  version "1.4.0"
+  sha256 "6f81aabcedccf33d1154ff1316f00a79d8c9b6f7f7581b1d40d56455c00738bd"
 
   url "https://github.com/vibetuned/battuta/releases/download/v#{version}/battuta_#{version}_universal.dmg"
   name "battuta"
