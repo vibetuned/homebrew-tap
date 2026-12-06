@@ -1,6 +1,6 @@
 cask "midi-stroke" do
-  version "1.1.1"
-  sha256 "184aa2d32a03a2c39574a5e9a28a4e98a51829fd277bf368124821ed6884f546"
+  version "1.2.0"
+  sha256 "c0a813f915334a223e18b15dc6b4590d48178c20734548216a5f739c415ab45b"
 
   url "https://github.com/vibetuned/midi-stroke/releases/download/v#{version}/Midi.Stroke_#{version}_universal.dmg"
   name "Midi Stroke"
